@@ -25,3 +25,6 @@
   "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
   "exclude": ["node_modules"]
 }
+
+
+psql 'postgresql://neondb_owner:npg_6EuUWP1fxpZi@ep-shiny-hill-a8vi132m-pooler.eastus2.azure.neon.tech/neondb?sslmode=require&channel_binding=require'
